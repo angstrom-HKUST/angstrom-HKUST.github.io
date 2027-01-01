@@ -36,22 +36,17 @@
               </div>
               <div style="float:left; width: 650px;">
                 <p>
-                Generative models are a class of machine learning models designed to estimate and sample from 
-                a probability distribution.
-                We propose a variational modelling method with differentiable temperature for canonical ensembles. 
-                Using a deep generative model, the free energy is estimated and minimized simultaneously 
-                in a continuous temperature range. 
-                At optimal, this generative model is a Boltzmann distribution with temperature dependence. 
-                The training process requires no dataset, and works with arbitrary tractable density generative models. 
-                <!--- We applied our method to study the phase transitions (PT) in the Ising and XY models, 
-                and showed that the direct-sampling simulation of our model is as accurate as 
-                the Markov Chain Monte Carlo (MCMC) simulation, but more efficient. 
-                Moreover, our method can give thermodynamic quantities as differentiable functions of temperature 
-                akin to an analytical solution. ---> 
-                Our breakthrough suggests that deep-learning direct sampling could, in the future, 
-                stand as an independent statistical mechanics method, 
-                no longer reliant on Markov Chain Monte Carlo and serving as a compelling alternative 
-                [<a href="https://arxiv.org/abs/2404.18404">Li, Zhang, and Pan (2025)</a>].
+                Generative models are a class of machine learning models designed to estimate and sample from a probability distribution. 
+                Building on this, we propose a variational modelling method with differentiable temperature for canonical ensembles: 
+                using a deep generative model, the free energy is estimated and minimized simultaneously across a continuous temperature range, 
+                so that at optimality the model reproduces the temperature-dependent Boltzmann distribution. 
+                The training process requires no dataset and works with arbitrary tractable-density generative models. 
+                Extending this framework, we further formulate a differentiable free-energy surface as a variational objective, 
+                which enables rare events to be observed directly rather than indirectly through long trajectories. 
+                Together, these results suggest that deep-learning direct sampling may stand as an independent statistical mechanics method, 
+                no longer reliant on Monte Carlo or molecular dynamics and serving as a compelling alternative.
+                [<a href="https://doi.org/10.1103/8wx7-kyx8">Li, Zhang, and Pan (2025)</a>]
+                [<a href="https://doi.org/10.1038/s42256-026-01361-2">Li, Chen, Zhang, and Pan (2026)</a>].
                 </p>  
               </div>   
              
